@@ -1,0 +1,90 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+   font-family: "Rubik Distressed", system-ui;
+    
+}
+
+.background{
+    background-image:url(./Screenshot\ \(27\).png);
+    background-size: cover;
+    height: 100vh;
+    padding-top: 1px;
+}
+
+.title{
+    text-shadow: 2px 2px 6px rgb(47, 44, 22);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 3%;
+    font-weight:580;
+}
+.display{
+    text-shadow: 2px 2px 6px rgb(47, 44, 22);
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.container{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 35% 35% 35%;
+    grid-template-rows: 33% 33% 33%;
+    max-width: 300px;
+}
+.tile{
+    
+    border:  solid rgb(255, 255, 255);
+    min-width: 100px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    cursor: pointer;
+    box-shadow: 2px 3px 7px rgb(29, 19, 19);
+     
+}
+.playerX{
+    color: rgb(255, 0, 0);
+}
+.playerO{
+    color: rgb(0, 47, 255);
+}
+.controls{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.main{
+    margin-top: 60px;
+    width: 500px;
+    box-shadow: -1px -1px 20px rgb(11, 39, 51);
+}
+#reset{
+    text-shadow: 2px 2px 6px rgb(47, 44, 22);
+}
+
+.zoom1{
+    transition: transform 1s;
+}
+
+.zoom1:hover{
+    transform: scale(1.1);
+}
+
+.zoom{
+    transition: transform .3s;
+}
+
+.zoom:hover{
+    transform: scale(1.07);
+}
